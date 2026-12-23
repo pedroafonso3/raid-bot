@@ -1,6 +1,6 @@
 # raid-bot
 
-Bot de Discord com um painel de emergência: ao clicar em **RAID**, quem está nas salas de voz da categoria é movido para a sala de RAID, e o cargo do time é marcado no chat.
+Bot de Discord para o jogo ROBRUN com um painel de emergência: ao clicar em **RAID**, quem está nas salas de voz da categoria é movido para a sala de RAID, e o cargo do time é marcado no chat.
 
 ## Estrutura
 
