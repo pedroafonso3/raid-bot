@@ -1,0 +1,16 @@
+[Unit]
+Description=Bot RAID
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=raidbot
+WorkingDirectory=/opt/raidbot
+EnvironmentFile=/opt/raidbot/.env
+ExecStart=/opt/raidbot/.venv/bin/python -m raidbot
+Restart=always
+RestartSec=5
+MemoryMax=200M
+
+[Install]
+WantedBy=multi-user.target
